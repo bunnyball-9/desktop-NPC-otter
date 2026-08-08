@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+
+# Swift/Xcode
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Secrets
+.env
+.env.*
+*.secret
+secrets.json
+config.local.*
+
+# API keys
+secrets/
