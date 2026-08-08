@@ -1,0 +1,447 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CD2B0822302735EC00CEA498 /* DesktopNPCApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B0821302735EC00CEA498 /* DesktopNPCApp.swift */; };
+		CD2B082F3027370E00CEA498 /* NPCWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B082E302736FA00CEA498 /* NPCWindowController.swift */; };
+		CD2B08313027374200CEA498 /* NPCView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B08303027373B00CEA498 /* NPCView.swift */; };
+		CD2B08333027375000CEA498 /* NPCPositionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B08323027374900CEA498 /* NPCPositionStore.swift */; };
+		CD2B08353027387000CEA498 /* NPCState.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B08343027386800CEA498 /* NPCState.swift */; };
+		CD2B08373027388C00CEA498 /* NPCController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B08363027388500CEA498 /* NPCController.swift */; };
+		CD2B083C30273E4A00CEA498 /* SpeechBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B083B30273E4500CEA498 /* SpeechBubble.swift */; };
+		CD2B084230273FC100CEA498 /* SettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B084130273FB400CEA498 /* SettingsWindowController.swift */; };
+		CD2B084730274A4900CEA498 /* NPCPersonality.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B084430273FD800CEA498 /* NPCPersonality.swift */; };
+		CD2B084830274A5500CEA498 /* ClaudeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B084530273FEC00CEA498 /* ClaudeService.swift */; };
+		CD2B084930274A6300CEA498 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B083E30273F5D00CEA498 /* KeychainHelper.swift */; };
+		CD2B084A30274A7F00CEA498 /* PromptBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B084630273FFE00CEA498 /* PromptBuilder.swift */; };
+		CD2B084B30274AA600CEA498 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B084030273F9300CEA498 /* SettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		CD2B081E302735EC00CEA498 /* DesktopNPC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DesktopNPC.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD2B0821302735EC00CEA498 /* DesktopNPCApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopNPCApp.swift; sourceTree = "<group>"; };
+		CD2B082E302736FA00CEA498 /* NPCWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NPCWindowController.swift; sourceTree = "<group>"; };
+		CD2B08303027373B00CEA498 /* NPCView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NPCView.swift; sourceTree = "<group>"; };
+		CD2B08323027374900CEA498 /* NPCPositionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NPCPositionStore.swift; sourceTree = "<group>"; };
+		CD2B08343027386800CEA498 /* NPCState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NPCState.swift; sourceTree = "<group>"; };
+		CD2B08363027388500CEA498 /* NPCController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NPCController.swift; sourceTree = "<group>"; };
+		CD2B083B30273E4500CEA498 /* SpeechBubble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechBubble.swift; sourceTree = "<group>"; };
+		CD2B083E30273F5D00CEA498 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		CD2B084030273F9300CEA498 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CD2B084130273FB400CEA498 /* SettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowController.swift; sourceTree = "<group>"; };
+		CD2B084430273FD800CEA498 /* NPCPersonality.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NPCPersonality.swift; sourceTree = "<group>"; };
+		CD2B084530273FEC00CEA498 /* ClaudeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeService.swift; sourceTree = "<group>"; };
+		CD2B084630273FFE00CEA498 /* PromptBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptBuilder.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CD2B0820302735EC00CEA498 /* DesktopNPC */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DesktopNPC;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CD2B081B302735EC00CEA498 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CD2B0815302735EC00CEA498 = {
+			isa = PBXGroup;
+			children = (
+				CD2B084330273FD000CEA498 /* Models */,
+				CD2B083F30273F8B00CEA498 /* UI */,
+				CD2B083D30273F4B00CEA498 /* AI */,
+				CD2B082C302736A800CEA498 /* App */,
+				CD2B081F302735EC00CEA498 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CD2B081F302735EC00CEA498 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CD2B081E302735EC00CEA498 /* DesktopNPC.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CD2B082C302736A800CEA498 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				CD2B084130273FB400CEA498 /* SettingsWindowController.swift */,
+				CD2B082D302736EA00CEA498 /* NPC */,
+				CD2B0821302735EC00CEA498 /* DesktopNPCApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CD2B082D302736EA00CEA498 /* NPC */ = {
+			isa = PBXGroup;
+			children = (
+				CD2B083B30273E4500CEA498 /* SpeechBubble.swift */,
+				CD2B08363027388500CEA498 /* NPCController.swift */,
+				CD2B08343027386800CEA498 /* NPCState.swift */,
+				CD2B08323027374900CEA498 /* NPCPositionStore.swift */,
+				CD2B08303027373B00CEA498 /* NPCView.swift */,
+				CD2B082E302736FA00CEA498 /* NPCWindowController.swift */,
+				CD2B0820302735EC00CEA498 /* DesktopNPC */,
+			);
+			path = NPC;
+			sourceTree = "<group>";
+		};
+		CD2B083D30273F4B00CEA498 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				CD2B084630273FFE00CEA498 /* PromptBuilder.swift */,
+				CD2B084530273FEC00CEA498 /* ClaudeService.swift */,
+				CD2B083E30273F5D00CEA498 /* KeychainHelper.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		CD2B083F30273F8B00CEA498 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				CD2B084030273F9300CEA498 /* SettingsView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		CD2B084330273FD000CEA498 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CD2B084430273FD800CEA498 /* NPCPersonality.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CD2B081D302735EC00CEA498 /* DesktopNPC */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CD2B0829302735ED00CEA498 /* Build configuration list for PBXNativeTarget "DesktopNPC" */;
+			buildPhases = (
+				CD2B081A302735EC00CEA498 /* Sources */,
+				CD2B081B302735EC00CEA498 /* Frameworks */,
+				CD2B081C302735EC00CEA498 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CD2B0820302735EC00CEA498 /* DesktopNPC */,
+			);
+			name = DesktopNPC;
+			packageProductDependencies = (
+			);
+			productName = DesktopNPC;
+			productReference = CD2B081E302735EC00CEA498 /* DesktopNPC.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CD2B0816302735EC00CEA498 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					CD2B081D302735EC00CEA498 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+				};
+			};
+			buildConfigurationList = CD2B0819302735EC00CEA498 /* Build configuration list for PBXProject "DesktopNPC" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CD2B0815302735EC00CEA498;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CD2B081F302735EC00CEA498 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CD2B081D302735EC00CEA498 /* DesktopNPC */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CD2B081C302735EC00CEA498 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CD2B081A302735EC00CEA498 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD2B08333027375000CEA498 /* NPCPositionStore.swift in Sources */,
+				CD2B084730274A4900CEA498 /* NPCPersonality.swift in Sources */,
+				CD2B083C30273E4A00CEA498 /* SpeechBubble.swift in Sources */,
+				CD2B08353027387000CEA498 /* NPCState.swift in Sources */,
+				CD2B08313027374200CEA498 /* NPCView.swift in Sources */,
+				CD2B084930274A6300CEA498 /* KeychainHelper.swift in Sources */,
+				CD2B084830274A5500CEA498 /* ClaudeService.swift in Sources */,
+				CD2B084A30274A7F00CEA498 /* PromptBuilder.swift in Sources */,
+				CD2B082F3027370E00CEA498 /* NPCWindowController.swift in Sources */,
+				CD2B0822302735EC00CEA498 /* DesktopNPCApp.swift in Sources */,
+				CD2B084230273FC100CEA498 /* SettingsWindowController.swift in Sources */,
+				CD2B08373027388C00CEA498 /* NPCController.swift in Sources */,
+				CD2B084B30274AA600CEA498 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CD2B0827302735ED00CEA498 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CD2B0828302735ED00CEA498 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		CD2B082A302735ED00CEA498 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Yogya.DesktopNPC;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CD2B082B302735ED00CEA498 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Yogya.DesktopNPC;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CD2B0819302735EC00CEA498 /* Build configuration list for PBXProject "DesktopNPC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CD2B0827302735ED00CEA498 /* Debug */,
+				CD2B0828302735ED00CEA498 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CD2B0829302735ED00CEA498 /* Build configuration list for PBXNativeTarget "DesktopNPC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CD2B082A302735ED00CEA498 /* Debug */,
+				CD2B082B302735ED00CEA498 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CD2B0816302735EC00CEA498 /* Project object */;
+}
